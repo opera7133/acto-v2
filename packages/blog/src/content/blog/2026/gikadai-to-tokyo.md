@@ -2,7 +2,7 @@
 title: 豊橋技科大生のための豊橋⇔東京移動ガイド
 pubDate: 2026-12-04
 updatedDate: 2026-12-04
-category: Zakki
+category: Transit
 draft: true
 ---
 こちらは++[TUT Advent Calendar 2026](https://adventar.org/calendars/12994)++ 4日目の記事です。
