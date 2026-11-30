@@ -9,7 +9,9 @@ draft: true
 
 特に明記していない限り、JR区間の乗車券は学割・片道乗車券、特急券は自由席がある場合は自由席特急券。
 
-![gikadai-tokyo-expanded.png](../../../assets/images/gikadai-tokyo-expanded-2.png)
+![豊橋技術科学大学から東京駅までの、東海道線・北陸線・中央線経由でのそれぞれのルートと所要時間](../../../assets/images/gikadai-tokyo-expanded-2.png)
+
+所要時間は目安で、乗換・待ち時間を含まない。
 
 ## 前提: 技科大から豊橋駅へ
 
