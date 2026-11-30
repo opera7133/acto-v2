@@ -9,7 +9,7 @@ draft: true
 
 特に明記していない限り、JR区間の乗車券は学割・片道乗車券、特急券は自由席がある場合は自由席特急券。
 
-![gikadai-tokyo-expanded.png](../../../assets/images/gikadai-tokyo-expanded-4.png)
+![gikadai-tokyo-expanded.png](../../../assets/images/gikadai-tokyo-expanded-5.png)
 
 ## TL;DR
 
