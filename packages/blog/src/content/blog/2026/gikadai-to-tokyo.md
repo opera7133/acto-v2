@@ -8,6 +8,8 @@ heroImage: ../../../assets/images/pxl20260930164110697.jpg
 ---
 こちらは++[TUT Advent Calendar 2026](https://adventar.org/calendars/12994)++ 4日目の記事です。
 
+宿舎生なのに1年の3分の1を実家で過ごしている人間による豊橋⇔東京移動ガイド。
+
 特に明記していない限り、JR区間の乗車券は学割・片道乗車券、特急券は自由席がある場合は自由席特急券。
 
 ![gikadai-tokyo-expanded.png](../../../assets/images/gikadai-tokyo-expanded-5.png)
