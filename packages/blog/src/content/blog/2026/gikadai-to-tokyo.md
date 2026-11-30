@@ -5,6 +5,8 @@ updatedDate: 2026-12-04
 category: Zakki
 draft: true
 ---
+こちらは++[TUT Advent Calendar 2026](https://adventar.org/calendars/12994)++ 4日目の記事です。
+
 特に明記していない限り、JR区間の乗車券は学割・片道乗車券、特急券は自由席がある場合は自由席特急券。
 
 ## 前提: 技科大から豊橋駅へ
