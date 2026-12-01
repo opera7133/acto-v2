@@ -1,9 +1,10 @@
 ---
 title: 豊橋技科大生のための豊橋⇔東京移動ガイド
 pubDate: 2026-12-04
-updatedDate: 2026-12-04
+updatedDate: ""
 category: Transit
 draft: true
+scheduled: true
 heroImage: ../../../assets/images/pxl20260930164110697.jpg
 ---
 こちらは[++TUT Advent Calendar 2026++](https://adventar.org/calendars/12994) 4日目の記事です。
