@@ -7,7 +7,7 @@ draft: true
 scheduled: true
 heroImage: ../../../assets/images/pxl20260930164110697.jpg
 ---
-こちらは[++TUT Advent Calendar 2026++](https://adventar.org/calendars/12994) 4日目の記事です。
+こちらは[TUT Advent Calendar 2026](https://adventar.org/calendars/12994) 4日目の記事です。
 
 宿舎生なのに1年の3分の1を実家で過ごしている人間による豊橋⇔東京移動ガイド。
 
@@ -205,6 +205,8 @@ JR東日本：3190円(乗車券) + 3253.5円(新幹線)
 ## おわりに
 
 何も考えず速く帰りたいのであれば新幹線に乗れば良いし、お金はないが時間があるのであれば御殿場線経由で帰れば良い。何を重視するかによっておすすめできるルートは変わるので、その日の財布と気分に応じて好きなルートで帰省してください。
+
+明日5日目の[TUT Advent Calendar 2026](https://adventar.org/calendars/12994)は、[はれくる](https://adventar.org/users/82364)さんの「DJをしてみた話」です。
 
 ## おまけ：運賃の計算に便利なアプリ
 
