@@ -35,7 +35,7 @@ content:
     view:
       layout: tree
       primary: title
-      fields: [title, pubDate, category, draft]
+      fields: [title, pubDate, category, draft, scheduled]
       sort: [pubDate, title]
       search: [title, body]
       default:
@@ -78,6 +78,11 @@ content:
         label: 下書き
         type: boolean
         default: true
+      - name: scheduled
+        label: 予約投稿
+        type: boolean
+        default: false
+        description: 有効にすると、公開日（JST）になったタイミングで自動的に下書きが解除され公開されます。
       - name: heroImage
         label: サムネイル画像
         type: image

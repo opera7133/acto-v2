@@ -20,6 +20,7 @@ const blog = defineCollection({
         image().optional(),
       ),
       draft: z.boolean().optional(),
+      scheduled: z.boolean().optional(),
     }),
 });
 

@@ -1,15 +1,15 @@
 {
   "name": "acto-v2",
   "devDependencies": {
-    "prettier": "3.8.5"
+    "prettier": "3.10.1"
   },
   "private": true,
   "scripts": {
-    "dev": "bun run --parallel dev:blog dev:cms",
+    "dev": "bun run --filter blog dev",
     "dev:blog": "bun run --filter blog dev",
     "build:blog": "bun run --filter blog build",
     "preview:blog": "bun run --filter blog preview",
-    "dev:cms": "bun run --filter cms dev"
+    "publish:scheduled": "bun run packages/blog/scripts/publish-scheduled.ts"
   },
   "workspaces": [
     "packages/*"

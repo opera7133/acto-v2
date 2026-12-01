@@ -9,8 +9,8 @@
 - アーカイブ (yyyy, yyyy/mm)
 - ページネーション
 - シンタックスハイライト
-- CMS
-  - markdown編集のほか、画像管理、サムネイル生成など
+- Pages CMS によるコンテンツ管理
+- GitHub Actions による予約投稿
 
 ## おまけ
 
