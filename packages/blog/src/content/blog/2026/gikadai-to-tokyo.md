@@ -1,7 +1,7 @@
 ---
 title: 豊橋技科大生のための豊橋⇔東京移動ガイド
 pubDate: 2026-12-04
-updatedDate: ""
+updatedDate: 2026-12-04
 category: Transit
 draft: false
 scheduled: false
@@ -106,6 +106,8 @@ heroImage: ../../../assets/images/pxl20260930164110697.jpg
 
 ### 深夜移動
 
+![image.png](../../../assets/images/image-1.png)
+
 高速バスは価格が変動するので明確な運賃はないが、目安は最安2500円〜3600円程度。
 
 およそ5時間程度で到着。4列シートに耐えられるのであれば候補。
@@ -206,7 +208,7 @@ JR東日本：3190円(乗車券) + 3253.5円(新幹線)
 
 何も考えず速く帰りたいのであれば新幹線に乗れば良いし、お金はないが時間があるのであれば御殿場線経由で帰れば良いと思います。何を重視するかによっておすすめできるルートは変わるので、その日の財布と気分に応じて好きなルートで帰省してください。
 
-明日5日目の[TUT Advent Calendar 2026](https://adventar.org/calendars/12994)は、[はれくる](https://adventar.org/users/82364)さんの「DJをしてみた話」です。
+明日5日目の[TUT Advent Calendar 2026](https://adventar.org/calendars/12994)は、[はれくる](https://adventar.org/users/82364)さんの「気になるお酒を調べてみよう！」です。
 
 ## おまけ：運賃の計算に便利なアプリ
 
